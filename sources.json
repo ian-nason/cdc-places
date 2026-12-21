@@ -1,28 +1,30 @@
 {
   "dataset_id": "cdc-places",
+  "note": "Socrata serves the bulk exports dynamically (per-request Last-Modified, weak ETag), so file-identity HEAD checks are not meaningful. The data identity is the view metadata's rowsUpdatedAt, checked here as pinned markers; a 'page-changed' on either metadata endpoint means a new or revised PLACES release: re-pin, rebuild, revalidate.",
   "sources": [
     {
-      "name": "county bulk CSV export (swc5-untb)",
-      "kind": "file",
+      "name": "county view metadata (swc5-untb) — pinned rowsUpdatedAt 2025-12-04T10:35:06Z, 229298 rows",
+      "kind": "page",
       "url": "https://data.cdc.gov/api/views/swc5-untb.json",
-      "note": "Socrata metadata endpoint; a changed rowsUpdatedAt means a new or revised release (pinned 1764844506 = 2025-12-04T10:35:06Z, 229298 rows)"
+      "pinned": {"contains": "\"rowsUpdatedAt\" : 1764844506"}
     },
     {
-      "name": "tract bulk CSV export (cwsq-ngmh)",
-      "kind": "file",
+      "name": "tract view metadata (cwsq-ngmh) — pinned rowsUpdatedAt 2025-12-12T17:27:23Z, 3047284 rows",
+      "kind": "page",
       "url": "https://data.cdc.gov/api/views/cwsq-ngmh.json",
-      "note": "Socrata metadata endpoint; pinned rowsUpdatedAt 1765560443 = 2025-12-12T17:27:23Z, 3047284 rows"
+      "pinned": {"contains": "\"rowsUpdatedAt\" : 1765560443"}
     },
     {
-      "name": "PLACES current release notes",
+      "name": "PLACES current release notes — the release label on the page controls, not the page's own update date",
       "kind": "page",
       "url": "https://www.cdc.gov/places/current-release-notes/index.html",
-      "note": "the release label on this page controls, not the page's own update date"
+      "pinned": {"contains": "current PLACES release (December 2025)"}
     },
     {
       "name": "PLACES measure definitions index",
       "kind": "page",
-      "url": "https://www.cdc.gov/places/measure-definitions/index.html"
+      "url": "https://www.cdc.gov/places/measure-definitions/index.html",
+      "pinned": {"contains": "PLACES measure definitions by category"}
     }
   ]
 }
