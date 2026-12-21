@@ -1,0 +1,18 @@
+{
+ "socrata_id": "swc5-untb",
+ "name": "places-county-2025",
+ "url": "https://data.cdc.gov/api/v3/views/swc5-untb/export.csv",
+ "metadata_url": "https://data.cdc.gov/api/views/swc5-untb.json",
+ "rows_updated_at_pre": 1764844506,
+ "rows_updated_at_post": 1764844506,
+ "row_count_pre": 229298,
+ "row_count_post": 229298,
+ "download_started_utc": "2026-12-21T03:11:36Z",
+ "download_finished_utc": "2026-12-21T03:11:47Z",
+ "gz_sha256": "94a5679d0dd8b625acb3fbf12873ad5e2a8f5803bcb5ca2a0f9958ed13f0e58e",
+ "gz_bytes": 10537678,
+ "csv_sha256": "1fdb53e64ad99414977e5acfe828bdb7f4fbf7783dec87a9abb38b0a96efebbb",
+ "csv_bytes": 63026528,
+ "gzip_applied_locally": false,
+ "stable": true
+}

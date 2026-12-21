@@ -1,0 +1,118 @@
+{
+ "edition": "CDC PLACES December 2025 release (county dataset rows updated 2025-12-04, tract 2025-12-12)",
+ "release_label": "December 2025",
+ "source_page": "https://www.cdc.gov/places/",
+ "data_portal": "https://data.cdc.gov/",
+ "retrieved": "2026-12-21",
+ "license": "Public domain (recorded in the data.cdc.gov dataset metadata for both views)",
+ "attribution": "Centers for Disease Control and Prevention, National Center for Chronic Disease Prevention and Health Promotion, Division of Population Health",
+ "extraction_note": "Bulk CSV export per geography via https://data.cdc.gov/api/v3/views/{id}/export.csv; the legacy /api/views/{id}/rows.csv?accessType=DOWNLOAD endpoint returned 410 Gone (Socrata feature_deprecated, sunset 2026-12-22). /api/views metadata (rowsUpdatedAt) and SODA row counts were verified immediately before and after each download and did not change. One compressed copy of each export is retained; sha256/bytes above are the decompressed CSV identity, gz_* the retained gzip copy.",
+ "files": [
+  {
+   "source_file_id": "county-csv",
+   "role": "export",
+   "name": "PLACES: Local Data for Better Health, County Data, 2025 release",
+   "url": "https://data.cdc.gov/api/v3/views/swc5-untb/export.csv",
+   "socrata_id": "swc5-untb",
+   "metadata_url": "https://data.cdc.gov/api/views/swc5-untb.json",
+   "sha256": "1fdb53e64ad99414977e5acfe828bdb7f4fbf7783dec87a9abb38b0a96efebbb",
+   "bytes": 63026528,
+   "gz_sha256": "94a5679d0dd8b625acb3fbf12873ad5e2a8f5803bcb5ca2a0f9958ed13f0e58e",
+   "gz_bytes": 10537678,
+   "rows_updated_at_epoch": 1764844506,
+   "rows_updated_at_utc": "2025-12-04T10:35:06Z",
+   "row_count": 229298,
+   "retrieved_utc": "2026-12-21T03:11:47Z",
+   "metadata_stable_across_download": true
+  },
+  {
+   "source_file_id": "tract-csv",
+   "role": "export",
+   "name": "PLACES: Local Data for Better Health, Census Tract Data, 2025 release",
+   "url": "https://data.cdc.gov/api/v3/views/cwsq-ngmh/export.csv",
+   "socrata_id": "cwsq-ngmh",
+   "metadata_url": "https://data.cdc.gov/api/views/cwsq-ngmh.json",
+   "sha256": "5d53fa3417c6b5c91318621cf60999f12c10ba13eb772e43af4fb24f032fb650",
+   "bytes": 867875962,
+   "gz_sha256": "754723cdfcad8413b93a9ba3394b4b6edc5721cc60ead1570b1294f341aac593",
+   "gz_bytes": 115807674,
+   "rows_updated_at_epoch": 1765560443,
+   "rows_updated_at_utc": "2025-12-12T17:27:23Z",
+   "row_count": 3047284,
+   "retrieved_utc": "2026-12-21T03:14:05Z",
+   "metadata_stable_across_download": true
+  },
+  {
+   "source_file_id": "release-notes",
+   "role": "control",
+   "name": "release-notes.html",
+   "url": "https://www.cdc.gov/places/current-release-notes/index.html",
+   "sha256": "3137c133e632a43464c4479bfebbe76933cb2fefb0bbfb7b1bbc366d84f3e7fc",
+   "bytes": 50573,
+   "retrieved_utc": "2026-12-21T03:07:33Z"
+  },
+  {
+   "source_file_id": "measure-definitions-index",
+   "role": "control",
+   "name": "measure-definitions.html",
+   "url": "https://www.cdc.gov/places/measure-definitions/index.html",
+   "sha256": "1b7c32d9ec2b3cb043c3387a13531ca2838f4624065d8762d9822e87d2a1612f",
+   "bytes": 48283,
+   "retrieved_utc": "2026-12-21T03:07:34Z"
+  },
+  {
+   "source_file_id": "definitions-disability",
+   "role": "control",
+   "name": "md-disability.html",
+   "url": "https://www.cdc.gov/places/measure-definitions/disability.html",
+   "sha256": "384520f13b646bf3babb50bd6326b750a9495c8777943633c375f7a68c5f32e8",
+   "bytes": 69946,
+   "retrieved_utc": "2026-12-21T03:08:02Z"
+  },
+  {
+   "source_file_id": "definitions-health-outcomes",
+   "role": "control",
+   "name": "md-health-outcomes.html",
+   "url": "https://www.cdc.gov/places/measure-definitions/health-outcomes.html",
+   "sha256": "843f7d4c104ef166a0f08970792da23c560c97306d8ab3ff51b677fc4d0a27ab",
+   "bytes": 127763,
+   "retrieved_utc": "2026-12-21T03:08:03Z"
+  },
+  {
+   "source_file_id": "definitions-health-related-social-needs",
+   "role": "control",
+   "name": "md-health-related-social-needs.html",
+   "url": "https://www.cdc.gov/places/measure-definitions/health-related-social-needs.html",
+   "sha256": "e84f1aca3c797642caf6a3e45513ec1567e85b63b05bfa86500cd030c635990f",
+   "bytes": 99041,
+   "retrieved_utc": "2026-12-21T03:08:04Z"
+  },
+  {
+   "source_file_id": "definitions-health-risk-behaviors",
+   "role": "control",
+   "name": "md-health-risk-behaviors.html",
+   "url": "https://www.cdc.gov/places/measure-definitions/health-risk-behaviors.html",
+   "sha256": "b039dbcae4efa98b4271ac71e0292bf2bf76eac26c003ca73c946802c4ac6f02",
+   "bytes": 69661,
+   "retrieved_utc": "2026-12-21T03:08:05Z"
+  },
+  {
+   "source_file_id": "definitions-health-status",
+   "role": "control",
+   "name": "md-health-status.html",
+   "url": "https://www.cdc.gov/places/measure-definitions/health-status.html",
+   "sha256": "30466bc650eea9937d71da0f17c42bc38dae42513a948c9a7f58a77dfac453d1",
+   "bytes": 61931,
+   "retrieved_utc": "2026-12-21T03:08:06Z"
+  },
+  {
+   "source_file_id": "definitions-prevention",
+   "role": "control",
+   "name": "md-prevention.html",
+   "url": "https://www.cdc.gov/places/measure-definitions/prevention.html",
+   "sha256": "501247de6e6710bf03405e7c9ad000bee6a5f1244fd56e0767b5fad3fbb64899",
+   "bytes": 110144,
+   "retrieved_utc": "2026-12-21T03:08:07Z"
+  }
+ ]
+}

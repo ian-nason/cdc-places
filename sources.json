@@ -1,0 +1,28 @@
+{
+  "dataset_id": "cdc-places",
+  "sources": [
+    {
+      "name": "county bulk CSV export (swc5-untb)",
+      "kind": "file",
+      "url": "https://data.cdc.gov/api/views/swc5-untb.json",
+      "note": "Socrata metadata endpoint; a changed rowsUpdatedAt means a new or revised release (pinned 1764844506 = 2025-12-04T10:35:06Z, 229298 rows)"
+    },
+    {
+      "name": "tract bulk CSV export (cwsq-ngmh)",
+      "kind": "file",
+      "url": "https://data.cdc.gov/api/views/cwsq-ngmh.json",
+      "note": "Socrata metadata endpoint; pinned rowsUpdatedAt 1765560443 = 2025-12-12T17:27:23Z, 3047284 rows"
+    },
+    {
+      "name": "PLACES current release notes",
+      "kind": "page",
+      "url": "https://www.cdc.gov/places/current-release-notes/index.html",
+      "note": "the release label on this page controls, not the page's own update date"
+    },
+    {
+      "name": "PLACES measure definitions index",
+      "kind": "page",
+      "url": "https://www.cdc.gov/places/measure-definitions/index.html"
+    }
+  ]
+}

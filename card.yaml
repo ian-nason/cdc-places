@@ -1,0 +1,45 @@
+repo: Nason/cdc-places-database
+file: cdc_places.duckdb
+pretty_name: CDC PLACES December 2025 (county + census tract health estimates)
+license: other
+license_name: us-government-public-domain
+license_link: https://www.usa.gov/government-works
+tags: [cdc, places, brfss, public-health, prevalence, counties, census-tracts, small-area-estimation, public-data, duckdb]
+size_category: 1M<n<10M
+alias: db
+intro: |
+  The CDC PLACES December 2025 release as one queryable DuckDB database: all 40
+  measures, for 3,144 counties (plus Connecticut's nine planning regions as county
+  equivalents and one national summary row) and 2020-vintage census tracts.
+  County rows carry both age-adjusted and crude prevalence; tract rows carry crude
+  prevalence only, exactly as published. These are small-area MODEL-BASED estimates
+  (multilevel regression and poststratification over BRFSS, ACS and census
+  population data) - not surveys conducted in each county, and not individual
+  health records. Every estimate keeps its 95% confidence interval, footnoted
+  suppressions and the population denominators supplied with the release.
+quick_start_sql: |
+  -- Counties with the highest modeled adult obesity prevalence (age-adjusted).
+  -- Model-based estimates: always read them with their confidence intervals.
+  SELECT g.name, g.state_abbr, e.value_percent,
+         e.lower_ci_percent, e.upper_ci_percent
+  FROM db.estimates e
+  JOIN db.geographies g USING (geography_type, location_id)
+  WHERE e.measure_id = 'OBESITY' AND e.geography_type = 'county'
+    AND e.estimate_type_id = 'AgeAdjPrv'
+  ORDER BY e.value_percent DESC LIMIT 10;
+footer: |
+  Coverage caveats (recorded in release_coverage): 35 measures use 2023 BRFSS data
+  and have NO estimates for Kentucky or Pennsylvania; the 5 measures carried over
+  from 2022 BRFSS (colorectal cancer screening, mammography, short sleep duration,
+  dental visits, all teeth lost) retain those states. The seven health-related
+  social-needs measures cover fewer states. Cervical cancer screening is not in
+  this release. County and tract estimates are modeled independently - do not
+  expect tract values to aggregate to the county value, and do not sum measures
+  into a composite "health score"; measures differ in eligible population and
+  observation year. Measure definitions, eligible populations and comparability
+  notes are in the measures table.
+  Source: data.cdc.gov bulk exports swc5-untb (county) and cwsq-ngmh (tract),
+  retrieved 2026-12-21 with pinned Socrata metadata; public domain, cite the
+  Centers for Disease Control and Prevention, PLACES, December 2025 release
+  (https://www.cdc.gov/places/).
+  Build pipeline and documentation: https://github.com/ian-nason/cdc-places

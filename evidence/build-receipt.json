@@ -1,0 +1,6 @@
+{
+ "git_commit": null,
+ "command": "build_database.py --county-gz ../download/places-county-2025.csv.gz --tract-gz ../download/places-tract-2025.csv.gz --definitions evidence/measure-definitions.json --source-manifest evidence/source-manifest.json --out data/cdc_places.duckdb --validation-out evidence/validation.json",
+ "environment": "python 3.12.3, duckdb 1.5.5, Linux x86_64",
+ "built_at": "2026-12-21T03:31:09Z"
+}

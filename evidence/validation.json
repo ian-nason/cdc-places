@@ -1,0 +1,387 @@
+{
+ "release_id": "december-2025",
+ "release_label": "December 2025",
+ "release_notes_url": "https://www.cdc.gov/places/current-release-notes/index.html",
+ "gate_a": {
+  "county-csv": {
+   "file": "../download/places-county-2025.csv.gz",
+   "expected_sha256": "1fdb53e64ad99414977e5acfe828bdb7f4fbf7783dec87a9abb38b0a96efebbb",
+   "actual_sha256": "1fdb53e64ad99414977e5acfe828bdb7f4fbf7783dec87a9abb38b0a96efebbb",
+   "expected_bytes": 63026528,
+   "actual_bytes": 63026528,
+   "match": true
+  },
+  "tract-csv": {
+   "file": "../download/places-tract-2025.csv.gz",
+   "expected_sha256": "5d53fa3417c6b5c91318621cf60999f12c10ba13eb772e43af4fb24f032fb650",
+   "actual_sha256": "5d53fa3417c6b5c91318621cf60999f12c10ba13eb772e43af4fb24f032fb650",
+   "expected_bytes": 867875962,
+   "actual_bytes": 867875962,
+   "match": true
+  }
+ },
+ "headers": {
+  "county-csv": [
+   "Year",
+   "StateAbbr",
+   "StateDesc",
+   "LocationName",
+   "DataSource",
+   "Category",
+   "Measure",
+   "Data_Value_Unit",
+   "Data_Value_Type",
+   "Data_Value",
+   "Data_Value_Footnote_Symbol",
+   "Data_Value_Footnote",
+   "Low_Confidence_Limit",
+   "High_Confidence_Limit",
+   "TotalPopulation",
+   "TotalPop18plus",
+   "LocationID",
+   "CategoryID",
+   "MeasureId",
+   "DataValueTypeID",
+   "Short_Question_Text",
+   "Geolocation"
+  ],
+  "tract-csv": [
+   "Year",
+   "StateAbbr",
+   "StateDesc",
+   "CountyName",
+   "CountyFIPS",
+   "LocationName",
+   "DataSource",
+   "Category",
+   "Measure",
+   "Data_Value_Unit",
+   "Data_Value_Type",
+   "Data_Value",
+   "Data_Value_Footnote_Symbol",
+   "Data_Value_Footnote",
+   "Low_Confidence_Limit",
+   "High_Confidence_Limit",
+   "TotalPopulation",
+   "TotalPop18plus",
+   "Geolocation",
+   "LocationID",
+   "CategoryID",
+   "MeasureId",
+   "DataValueTypeID",
+   "Short_Question_Text"
+  ]
+ },
+ "lexical": {
+  "raw_county": {
+   "bad_year": 0,
+   "bad_value": 0,
+   "bad_low": 0,
+   "bad_high": 0,
+   "bad_pop": 0,
+   "bad_pop18": 0,
+   "bad_unit": 0,
+   "bad_source": 0,
+   "bad_type": 0
+  },
+  "raw_tract": {
+   "bad_year": 0,
+   "bad_value": 0,
+   "bad_low": 0,
+   "bad_high": 0,
+   "bad_pop": 0,
+   "bad_pop18": 0,
+   "bad_unit": 0,
+   "bad_source": 0,
+   "bad_type": 0
+  }
+ },
+ "measures": {
+  "count": 40,
+  "carried_2022": [
+   "COLON_SCREEN",
+   "DENTAL",
+   "MAMMOUSE",
+   "SLEEP",
+   "TEETHLOST"
+  ],
+  "aliases_used": [
+   "ACCESS2",
+   "CHECKUP",
+   "FOODSTAMP",
+   "LONELINESS",
+   "SHUTUTILITY"
+  ]
+ },
+ "geographies": {
+  "county": 3144,
+  "tract": 83522,
+  "us": 1
+ },
+ "coverage_rows": 45,
+ "per_measure_missing_states": {
+  "ACCESS2": [
+   "KY",
+   "PA"
+  ],
+  "ARTHRITIS": [
+   "KY",
+   "PA"
+  ],
+  "BINGE": [
+   "KY",
+   "PA"
+  ],
+  "BPHIGH": [
+   "KY",
+   "PA"
+  ],
+  "BPMED": [
+   "KY",
+   "PA"
+  ],
+  "CANCER": [
+   "KY",
+   "PA"
+  ],
+  "CASTHMA": [
+   "KY",
+   "PA"
+  ],
+  "CHD": [
+   "KY",
+   "PA"
+  ],
+  "CHECKUP": [
+   "KY",
+   "PA"
+  ],
+  "CHOLSCREEN": [
+   "KY",
+   "PA"
+  ],
+  "COGNITION": [
+   "KY",
+   "PA"
+  ],
+  "COPD": [
+   "KY",
+   "PA"
+  ],
+  "CSMOKING": [
+   "KY",
+   "PA"
+  ],
+  "DEPRESSION": [
+   "KY",
+   "PA"
+  ],
+  "DIABETES": [
+   "KY",
+   "PA"
+  ],
+  "DISABILITY": [
+   "KY",
+   "PA"
+  ],
+  "EMOTIONSPT": [
+   "CO",
+   "FL",
+   "KY",
+   "OR",
+   "PA",
+   "SD",
+   "TN",
+   "TX",
+   "VT",
+   "WA",
+   "WY"
+  ],
+  "FOODINSECU": [
+   "CO",
+   "FL",
+   "KY",
+   "OR",
+   "PA",
+   "SD",
+   "TN",
+   "TX",
+   "VT",
+   "WA",
+   "WY"
+  ],
+  "FOODSTAMP": [
+   "CO",
+   "FL",
+   "KY",
+   "OR",
+   "PA",
+   "SD",
+   "TN",
+   "TX",
+   "VT",
+   "WA",
+   "WY"
+  ],
+  "GHLTH": [
+   "KY",
+   "PA"
+  ],
+  "HEARING": [
+   "KY",
+   "PA"
+  ],
+  "HIGHCHOL": [
+   "KY",
+   "PA"
+  ],
+  "HOUSINSECU": [
+   "CO",
+   "FL",
+   "KY",
+   "OR",
+   "PA",
+   "SD",
+   "TN",
+   "TX",
+   "VT",
+   "WA",
+   "WY"
+  ],
+  "INDEPLIVE": [
+   "KY",
+   "PA"
+  ],
+  "LACKTRPT": [
+   "CO",
+   "FL",
+   "KY",
+   "OR",
+   "PA",
+   "SD",
+   "TN",
+   "TX",
+   "VT",
+   "WA",
+   "WY"
+  ],
+  "LONELINESS": [
+   "CO",
+   "FL",
+   "KY",
+   "OR",
+   "PA",
+   "SD",
+   "TN",
+   "TX",
+   "VT",
+   "WA",
+   "WY"
+  ],
+  "LPA": [
+   "KY",
+   "PA"
+  ],
+  "MHLTH": [
+   "KY",
+   "PA"
+  ],
+  "MOBILITY": [
+   "KY",
+   "PA"
+  ],
+  "OBESITY": [
+   "KY",
+   "PA"
+  ],
+  "PHLTH": [
+   "KY",
+   "PA"
+  ],
+  "SELFCARE": [
+   "KY",
+   "PA"
+  ],
+  "SHUTUTILITY": [
+   "CO",
+   "FL",
+   "KY",
+   "OR",
+   "PA",
+   "SD",
+   "TN",
+   "TX",
+   "VT",
+   "WA",
+   "WY"
+  ],
+  "STROKE": [
+   "KY",
+   "PA"
+  ],
+  "VISION": [
+   "KY",
+   "PA"
+  ]
+ },
+ "source_files": 10,
+ "validation": {
+  "county_rows": 229298,
+  "tract_rows": 3047284,
+  "candidate_key_duplicates": 0,
+  "bad_fips_widths": 0,
+  "us_location_ids": 1,
+  "values_out_of_0_100": 0,
+  "ci_ordering_violations": 0,
+  "missing_values": 66,
+  "missing_without_footnote": 0,
+  "footnotes": {
+   "#": [
+    "The estimates are based on 39 states and DC.",
+    14
+   ],
+   "*": [
+    "Estimates suppressed for population less than 50",
+    66
+   ]
+  },
+  "ky_pa_split": {
+   "2022": {
+    "measures": 5,
+    "with_ky_pa": 5
+   },
+   "2023": {
+    "measures": 35,
+    "with_ky_pa": 0
+   }
+  },
+  "ky_pa_rows": {
+   "KY": 7692,
+   "PA": 17707
+  },
+  "tract_estimate_types": [
+   "CrdPrv"
+  ],
+  "county_type_asymmetries": 0,
+  "tract_county_link_mismatches": 0,
+  "estimates_without_measure": 0,
+  "estimates_without_geography": 0,
+  "estimates_without_source_file": 0,
+  "population_inconsistencies": 0,
+  "states_counties": {
+   "county": 3144,
+   "tract": 83522,
+   "us": 1
+  }
+ },
+ "table_counts": {
+  "estimate_types": 2,
+  "estimates": 3276582,
+  "geographies": 86667,
+  "measures": 40,
+  "release_coverage": 45,
+  "source_files": 10
+ },
+ "output": "data/cdc_places.duckdb",
+ "status": "ok"
+}

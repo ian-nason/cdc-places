@@ -1,0 +1,18 @@
+{
+ "socrata_id": "cwsq-ngmh",
+ "name": "places-tract-2025",
+ "url": "https://data.cdc.gov/api/v3/views/cwsq-ngmh/export.csv",
+ "metadata_url": "https://data.cdc.gov/api/views/cwsq-ngmh.json",
+ "rows_updated_at_pre": 1765560443,
+ "rows_updated_at_post": 1765560443,
+ "row_count_pre": 3047284,
+ "row_count_post": 3047284,
+ "download_started_utc": "2026-12-21T03:11:58Z",
+ "download_finished_utc": "2026-12-21T03:14:05Z",
+ "gz_sha256": "754723cdfcad8413b93a9ba3394b4b6edc5721cc60ead1570b1294f341aac593",
+ "gz_bytes": 115807674,
+ "csv_sha256": "5d53fa3417c6b5c91318621cf60999f12c10ba13eb772e43af4fb24f032fb650",
+ "csv_bytes": 867875962,
+ "gzip_applied_locally": false,
+ "stable": true
+}

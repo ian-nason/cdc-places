@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 21 Dec 2026 03:11:36 GMT
+Content-Type: text/csv; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Last-Modified: Mon, 21 Dec 2026 03:11:36 GMT
+ETag: W/"WgyCkS3GIN-2BTNBtEt0Wj-iQapzNBYMj-UF45lpyYg--gzip"
+x-soda2-secondary: pg.pg8-c-fedramp-prod
+x-soda2-cached: false
+x-soda2-data-out-of-date: []
+Vary: Accept-Encoding
+Content-Encoding: gzip
+X-Socrata-Region: aws-us-east-1-fedramp-prod
+X-Socrata-RequestId: e9a1e3befe6271a6b0cbd5607b318ea2
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+

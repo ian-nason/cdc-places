@@ -1,0 +1,442 @@
+[
+ {
+  "measure_name": "Disability measure definitions",
+  "category_id": "DISABLT",
+  "category_page": "md-disability.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression, post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who were asked to report on the presence of six types of disability 1 related to serious difficulty including: 1) Hearing. 2) Vision. 3) Concentrating, remembering, or making decisions (i.e., cognition). 4) Walking or climbing stairs (i.e., mobility). 5) Dressing or bathing (i.e., self-care). 6) Doing errands alone (i.e., independent living). See each disability type ( hearing , vision , cognition , mobility , self-care , independent living ) and any disability for related survey questions. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Current",
+  "notes": "The six-item disability standard series of questions represents a minimum standard, and the questions and answer categories cannot be changed 1 . The six questions provide a conservative estimate in that they emphasize “serious” difficulty doing functions, thus potentially excluding people with less severe impairments 5 . As with all self-reported sample surveys, BRFSS data might be subject to systematic error resulting from noncoverage, nonresponse, or measurement bias. Prevalence estimates of disability have been shown to vary across surveys with differences attributed to several factors, including survey context, assessment, design, and administration 6 County estimates of disability prevalence generated using the PLACES approach were moderately correlated with direct estimates from the American Community Survey, which is typical in small-area estimation validation studies when comparing data from different surveys 7 ."
+ },
+ {
+  "measure_name": "Hearing disability among adults",
+  "category_id": "DISABLT",
+  "category_page": "md-disability.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression, post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability of having a hearing disability (reporting ‘yes’ to the question: “Are you deaf or do you have serious difficulty hearing?”). The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": ""
+ },
+ {
+  "measure_name": "Vision disability among adults",
+  "category_id": "DISABLT",
+  "category_page": "md-disability.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression, post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability of having a vision disability (reporting ‘yes’ to the question: “Are you blind or do you have serious difficulty seeing, even when wearing glasses?”). The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": ""
+ },
+ {
+  "measure_name": "Cognitive disability among adults",
+  "category_id": "DISABLT",
+  "category_page": "md-disability.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression, post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability of having a cognitive disability (reporting ‘yes’ to the question: “Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions?”). The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": ""
+ },
+ {
+  "measure_name": "Mobility disability among adults",
+  "category_id": "DISABLT",
+  "category_page": "md-disability.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression, post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability of having a mobility disability (reporting ‘yes’ to the question: “Do you have serious difficulty walking or climbing stairs?”). The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": ""
+ },
+ {
+  "measure_name": "Self-care disability among adults",
+  "category_id": "DISABLT",
+  "category_page": "md-disability.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression, post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability of having a self-care disability (reporting ‘yes’ to the question: “Do you have difficulty dressing or bathing?”). The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": ""
+ },
+ {
+  "measure_name": "Independent living disability among adults",
+  "category_id": "DISABLT",
+  "category_page": "md-disability.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression, post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability of having an independent living disability (reporting ‘yes’ to the question: “Because of a physical, mental, or emotional condition, do you have difficulty doing errands alone, such as visiting a doctor’s office or shopping?”). The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": ""
+ },
+ {
+  "measure_name": "Any disability among adults",
+  "category_id": "DISABLT",
+  "category_page": "md-disability.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression, post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who said yes to at least one of six disability questions below: “Are you deaf or do you have serious difficulty hearing?” “Are you blind or do you have serious difficulty seeing, even when wearing glasses?” “Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions?” “Do you have serious difficulty walking or climbing stairs?” “Do you have difficulty dressing or bathing?” “Because of a physical, mental, or emotional condition, do you have difficulty doing errands alone, such as visiting a doctor´s office or shopping?”. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Current",
+  "notes": ""
+ },
+ {
+  "measure_name": "Arthritis among adults",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability of having arthritis (reporting ‘yes’ to the question: “Have you ever been told by a doctor or other health professional that you have some form of arthritis, rheumatoid arthritis, gout, lupus, or fibromyalgia?”) The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": "Doctor-diagnosed arthritis is self-reported and is not confirmed by a health care provider or objective monitoring."
+ },
+ {
+  "measure_name": "Current asthma among adults",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability of having current asthma (reporting ‘yes’ to both of the questions, “Have you ever been told by a doctor, nurse, or other health professional that you have asthma?” and the question, “Do you still have asthma?”). The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted) Time Period of Case Definition Calendar year",
+  "time_period": "",
+  "notes": "Physician-diagnosed asthma is self-reported and was not confirmed by a healthcare provider or objective monitoring."
+ },
+ {
+  "measure_name": "High blood pressure among adults",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report ever having been told by a doctor, nurse, or other health professional that they have high blood pressure. Women who were told they had high blood pressure only during pregnancy and those who were told they had borderline hypertension are not included. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Past 12 months",
+  "notes": "Indicator does not measure the proportion of adults who currently have undiagnosed high blood pressure and thus likely results in an underestimate of the prevalence of high blood pressure. Indicator is based on having been told that one has high blood pressure and is subject to recall and actually having been told. Additionally, reports are not validated against actual blood pressure measurements or medical records. Survey questions are part of the BRFSS Rotating Core (odd years)."
+ },
+ {
+  "measure_name": "Cancer (non-skin) or melanoma among adults",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability of having cancer (reporting ‘yes’ to the question: “Have you ever been told by a doctor, nurse, or other health professional that you had melanoma or any other types of cancer?” and “no” to the question, “Have you ever been told by a doctor, nurse, or other health professional that you had skin cancer that is not melanoma?”). The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Past year",
+  "notes": "Doctor-diagnosed cancer is self-reported and is not confirmed by a healthcare provider or objective monitoring. This measure is not specific to cancer type."
+ },
+ {
+  "measure_name": "High cholesterol among adults who have ever been screened",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report having ever been screened for high cholesterol and told by a doctor, nurse, or other health professional that they had high cholesterol. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": "This measure does not include people with high cholesterol who have not had their blood cholesterol checked. Survey questions are part of the BRFSS Rotating Core (odd years)."
+ },
+ {
+  "measure_name": "Chronic kidney disease among adults",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults aged 18 years and older who report ever having been told by a doctor, nurse, or other health professional that they have kidney disease. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime (before 2022)",
+  "notes": "The estimated prevalence of CKD in the U.S. population is likely to be an underestimate because BRFSS is a telephone survey that excludes the institutionalized population, in whom the prevalence is likely to be higher, 28 and because the prevalence is based on self-report. Most persons with CKD are unaware of their condition. 27 In addition, one data point is available. The following question was asked for the first time in the 2011 BRFSS core questionnaire: “Has a doctor, nurse, or other health professional EVER told you have kidney disease? Do NOT include kidney stones, bladder infection, or incontinence.” 29"
+ },
+ {
+  "measure_name": "Chronic obstructive pulmonary disease among adults",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report having ever been told by a doctor, nurse, or other health professional they had chronic obstructive pulmonary disease (COPD), emphysema, or chronic bronchitis. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": "The measure is based on being diagnosed by a physician and respondent recall of the diagnosis and may underestimate the true prevalence."
+ },
+ {
+  "measure_name": "Coronary heart disease among adults",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report ever having been told by a doctor, nurse, or other health professional that they had angina or coronary heart disease. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": "The measure is based on being diagnosed by a physician and respondent recall of the diagnosis and might underestimate the true prevalence."
+ },
+ {
+  "measure_name": "Depression among adults",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who responded yes to having ever been told by a doctor, nurse, or other health professional they had a depressive disorder, including depression, major depression, dysthymia, or minor depression. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": "The question only assesses lifetime, not necessarily current, depression, and does not assess the severity or duration of depression."
+ },
+ {
+  "measure_name": "Diagnosed diabetes among adults",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report being told by a doctor or other health professional that they have diabetes (other than diabetes during pregnancy for female respondents). The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Lifetime",
+  "notes": "Nearly one-fourth of U.S. adults with diabetes are undiagnosed. 39 As self-awareness of having diabetes is low, the prevalence of diabetes may be underestimated."
+ },
+ {
+  "measure_name": "Obesity among adults",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among respondents aged ≥18 years who have a body mass index (BMI) ≥30.0 kg/m² calculated from self-reported weight and height. Exclude the following: Height: data from respondents measuring <3 ft or ≥8 ft Weight: data from respondents weighing <50 lbs or ≥650 lbs BMI: data from respondents with BMI <12 kg/m2 or ≥100 kg/m2 The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Current",
+  "notes": "Self-reports of height and weight lead to lower BMI estimates compared to estimates obtained when height and weight are measured. 46"
+ },
+ {
+  "measure_name": "All teeth lost among adults aged ≥65 years",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "Adults aged 65 years and older",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults aged 65 years and older who report having lost all of their natural teeth due to tooth decay or gum disease. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Current",
+  "notes": "Questions are part of the rotating core, currently collected in even years."
+ },
+ {
+  "measure_name": "Stroke among adults",
+  "category_id": "HLTHOUT",
+  "category_page": "md-health-outcomes.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report ever having been told by a doctor, nurse, or other health professional that they have had a stroke. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted).",
+  "time_period": "Lifetime",
+  "notes": "The measure is based on being diagnosed by a physician and respondent recall of the diagnosis and might underestimate the true prevalence."
+ },
+ {
+  "measure_name": "Feelings of loneliness among adults",
+  "category_id": "SOCLNEED",
+  "category_page": "md-health-related-social-needs.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report always/usually/sometimes feeling lonely. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Current",
+  "notes": "This measure used the survey question that is part of the Social Determinants and Health Equity optional module of the Behavioral Risk Factor Surveillance System. This measure is only available for states that chose to administer the module."
+ },
+ {
+  "measure_name": "Receipt of food stamps in the past 12 months among adults",
+  "category_id": "SOCLNEED",
+  "category_page": "md-health-related-social-needs.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who reported receiving food stamps, also called SNAP, the Supplemental Nutrition Assistance Program, on an EBT card. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Past 12 months",
+  "notes": "This measure used the survey question that is part of the Social Determinants and Health Equity optional module of the Behavioral Risk Factor Surveillance System. This measure is only available for states that chose to administer the module."
+ },
+ {
+  "measure_name": "Food insecurity in the past 12 months among adults",
+  "category_id": "SOCLNEED",
+  "category_page": "md-health-related-social-needs.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who reported that the food that they bought always/usually/sometimes did not last, and they didn’t have money to get more. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Past 12 months",
+  "notes": "This measure used the survey question that is part of the Social Determinants and Health Equity optional module of the Behavioral Risk Factor Surveillance System. This measure is only available for states that chose to administer the module."
+ },
+ {
+  "measure_name": "Housing insecurity in the past 12 months among adults",
+  "category_id": "SOCLNEED",
+  "category_page": "md-health-related-social-needs.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who were not able to pay mortgage, rent, or utility bill in the past 12 months. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Past 12 months",
+  "notes": "Indicator does not convey a comprehensive measure of housing instability. The indicator does not include housing and neighborhood safety, housing quality, crowding, or residential stability (moving frequently). This measure used the survey question that is part of the Social Determinants and Health Equity optional module of the Behavioral Risk Factor Surveillance System. This measure is only available for states that chose to administer the module."
+ },
+ {
+  "measure_name": "Utility services threat in the past 12 months among adults",
+  "category_id": "SOCLNEED",
+  "category_page": "md-health-related-social-needs.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who reported that an electric, gas, oil, or water company threatened to shut off services at any time during the prior 12 months. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Past 12 months",
+  "notes": "This measure used the survey question that is part of the Social Determinants and Health Equity optional module of the Behavioral Risk Factor Surveillance System. This measure is only available for states that chose to administer the module."
+ },
+ {
+  "measure_name": "Lack of reliable transportation in the past 12 months among adults",
+  "category_id": "SOCLNEED",
+  "category_page": "md-health-related-social-needs.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who reported a lack of reliable transportation keeping them from medical appointments, meetings, work, or from getting things needed for daily living in the past 12 months. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Past 12 months",
+  "notes": "This measure used the survey question that is part of the Social Determinants and Health Equity optional module of the Behavioral Risk Factor Surveillance System. This measure is only available for states that chose to administer the module."
+ },
+ {
+  "measure_name": "Lack of social and emotional support among adults",
+  "category_id": "SOCLNEED",
+  "category_page": "md-health-related-social-needs.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report sometimes, rarely, or never getting the social and emotional support needed. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Current",
+  "notes": "None"
+ },
+ {
+  "measure_name": "Binge drinking among adults",
+  "category_id": "RISKBEH",
+  "category_page": "md-health-risk-behaviors.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report having ≥5 drinks (men) or ≥4 drinks (women) on ≥1 occasion during the previous 30 days. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Past 30 days",
+  "notes": "The measure does not convey the frequency or intensity of binge drinking or the specific amount of alcohol consumed, all of which affect the risks of alcohol-related harms."
+ },
+ {
+  "measure_name": "Current cigarette smoking among adults",
+  "category_id": "RISKBEH",
+  "category_page": "md-health-risk-behaviors.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report having smoked ≥ 100 cigarettes in their lifetime and currently smoke every day or some days. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Current",
+  "notes": "This measure does not convey the lifetime or current number of cigarettes smoked. Each of these factors can affect the risk of acquiring chronic disease from smoking cigarettes. Additionally, the indicator does not measure intent or attempts to quit smoking among smokers or exposure to secondhand smoke among nonsmokers. Other Objectives or Recommendations Healthy People 2030 objective: TU-02. Reduce current cigarette smoking in adults."
+ },
+ {
+  "measure_name": "No leisure-time physical activity among adults",
+  "category_id": "RISKBEH",
+  "category_page": "md-health-risk-behaviors.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability of having no leisure-time physical activity (reporting ‘No’ to the question: “During the past month, other than your regular job, did you participate in any physical activities or exercises such as running, calisthenics, golf, gardening, or walking for exercise?”). The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Past month",
+  "notes": "This measure captures information only about non-occupational physical activity. Other Objectives or Recommendations Healthy People 2030 objective: PA-01. Reduce the proportion of adults who do no physical activity in their free time."
+ },
+ {
+  "measure_name": "Short sleep duration among adults",
+  "category_id": "RISKBEH",
+  "category_page": "md-health-risk-behaviors.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report usually getting insufficient sleep duration (<7 hours, on average, during a 24-hour period). 11 The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Average 24-hour period",
+  "notes": "This measure does not convey variation in sleep duration (for instance, weekday vs. weekend sleep) or quality of sleep. Both might affect the risk for chronic disease. Indicator does not identify specific sleep problems, such as sleep disordered breathing, which are associated with different chronic conditions. This measure is part of the rotating core and is administered in even years. Other Objectives or Recommendations Healthy People 2030 objective: SH-03. Increase the proportion of adults who get enough sleep duration."
+ },
+ {
+  "measure_name": "Frequent mental distress among adults",
+  "category_id": "HLTHSTAT",
+  "category_page": "md-health-status.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults aged ≥ 18 years who report that their mental health (including stress, depression, and problems with emotions) was not good for 14 or more days during the past 30 days. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted) Time Period of Case Past 30 days Definition",
+  "time_period": "",
+  "notes": "Although this measure is based on self-assessment, the number of days has been demonstrated to have good reliability, validity, and responsiveness."
+ },
+ {
+  "measure_name": "Frequent physical distress among adults",
+  "category_id": "HLTHSTAT",
+  "category_page": "md-health-status.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who reported 14 or more days, during the past 30 days, that their physical health (including physical illness and injury) was not good. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Past 30 days",
+  "notes": "None"
+ },
+ {
+  "measure_name": "Fair or poor self-rated health status among adults",
+  "category_id": "HLTHSTAT",
+  "category_page": "md-health-status.html",
+  "population": "All Adults",
+  "definition": "A multi-level regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report their general health status as “fair” or “poor”. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Current",
+  "notes": "This measure is based on self-assessment only and does not include an objective health component."
+ },
+ {
+  "measure_name": "Lack of health insurance among adults aged 18–64 years",
+  "category_id": "PREVENT",
+  "category_page": "md-prevention.html",
+  "population": "Adults aged 18–64 years",
+  "definition": "A multilevel regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults aged 18–64 who report having no current health insurance coverage. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Current",
+  "notes": "Because individuals might move in and out of health insurance, this indicator might underestimate the prevalence of a lack of health insurance."
+ },
+ {
+  "measure_name": "Routine checkup within the past year among adults",
+  "category_id": "PREVENT",
+  "category_page": "md-prevention.html",
+  "population": "All Adults",
+  "definition": "A multilevel regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report having been to a doctor for a routine checkup (e.g., a general physical exam, not an exam for a specific injury, illness, or condition) in the previous year. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Previous year",
+  "notes": "None"
+ },
+ {
+  "measure_name": "Visited dentist or dental clinic in the past year among adults",
+  "category_id": "PREVENT",
+  "category_page": "md-prevention.html",
+  "population": "All Adults",
+  "definition": "A multilevel regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults who report having been to the dentist or dental clinic in the past year. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "In the past year",
+  "notes": "This indicator does not convey reasons for dental visits and is self-reported. Survey questions are part of the BRFSS rotating core, currently collected in even years."
+ },
+ {
+  "measure_name": "Taking medicine to control high blood pressure among adults with high blood pressure",
+  "category_id": "PREVENT",
+  "category_page": "md-prevention.html",
+  "population": "All Adults",
+  "definition": "A multilevel regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults with high blood pressure who reported currently taking medicine for high blood pressure. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Current",
+  "notes": "This measure does not include people with hypertension who have their blood pressure successfully controlled through lifestyle changes and without medication. It only measures those who recall being told they have high blood pressure and not those who have not been told they have high blood pressure. This information is not validated against actual blood pressure measurements or medical records. Survey questions are part of the BRFSS rotating core (odd years)."
+ },
+ {
+  "measure_name": "Cholesterol screening among adults",
+  "category_id": "PREVENT",
+  "category_page": "md-prevention.html",
+  "population": "All Adults",
+  "definition": "A multilevel regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among respondents aged ≥18 years who report having their cholesterol checked within the previous 5 years. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Previous 5 years",
+  "notes": "The validity and reliability of this measure can be low because patients might not be aware of the specific tests conducted on their blood samples collected in clinical settings."
+ },
+ {
+  "measure_name": "Mammography use among women aged 50–74 years",
+  "category_id": "PREVENT",
+  "category_page": "md-prevention.html",
+  "population": "Women aged 50–74 years",
+  "definition": "A multilevel regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among women aged 50–74 years who report having had a mammogram within the previous 2 years. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Previous 2 years",
+  "notes": "Recommendations for mammography screening are not always consistent among national groups. Survey questions are part of the BRFSS rotating Core (even years)."
+ },
+ {
+  "measure_name": "Cervical cancer screening among women aged 21–65 years",
+  "category_id": "PREVENT",
+  "category_page": "md-prevention.html",
+  "population": "Women aged 21–65 years",
+  "definition": "A multilevel regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among female respondents aged 21–65 years who did not report having had a hysterectomy and who report having had a Papanicolaou (Pap) test within the previous 3 years OR female respondents aged 30–65 years who reported having had a human papilloma virus (HPV) test alone or in combination with a PAP test (also known as a co-test) within the previous 5 years. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "For age 21–65: Previous 3 years for Pap test alone For age 30–65 only: Previous 5 years for HPV test alone or in combination with a Pap test (co-test).",
+  "notes": "In August 2018, the USPSTF changed its cervical cancer screening recommendation to include another type of screening (hrHPV testing alone every 5 years). Estimates of people getting cervical cancer screening since 2018 are not comparable to previous years. Recommendations for cervical cancer screening are not always consistent among national groups. Survey questions are part of the BRFSS rotating core (even years)."
+ },
+ {
+  "measure_name": "Colorectal cancer screening among adults aged 45–75 years",
+  "category_id": "PREVENT",
+  "category_page": "md-prevention.html",
+  "population": "Adults aged 45–75 years",
+  "definition": "A multilevel regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults aged 45–75 years who report having one of the following: a fecal occult blood test (FOBT) within the previous year, a fecal immunochemical test (FIT)-DNA test within the previous 3 years, a sigmoidoscopy within the previous 5 years, a sigmoidoscopy within the previous 10 years with a FIT in the past year, a colonoscopy within the previous 10 years, or a CT colonography (virtual colonoscopy) within the previous 5 years. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Previous year for FOBT alone, previous 3 years for FIT-DNA test alone, previous 5 years for sigmoidoscopy alone, 10 years for a sigmoidoscopy combined with a FIT in the past year, 10 years for a colonoscopy alone, and every 5 years for CT colonography (virtual colonoscopy) alone.",
+  "notes": "In May 2021, the U.S. Preventive Services Task Force changed its colorectal cancer screening recommendation. The age at which adults at average risk of getting colorectal cancer were recommended to begin screening was lowered from 50 to 45. 27 The 2020 BRFSS colorectal cancer screening questions changed to list five test types (FIT, sigmoidoscopy, colonoscopy, FIT-DNA, and CT colonography) instead of three test types (FIT, sigmoidoscopy, and colonoscopy). Estimates of people getting colorectal cancer screening since 2021 are not comparable to previous years. Recommendations for colorectal cancer screening are not always consistent among national groups. Survey questions are part of the BRFSS rotating core (even years)."
+ },
+ {
+  "measure_name": "Older adults aged ≥65 years who are up to date on a core set of clinical preventive services by sex",
+  "category_id": "PREVENT",
+  "category_page": "md-prevention.html",
+  "population": "Adults aged 65 years and older",
+  "definition": "A multilevel regression and post-stratification approach was applied to BRFSS and ACS data to compute a detailed probability among adults aged 65 years and older by sex as follows: Women: Number of women aged ≥65 years reporting having received all of the following: an influenza vaccination in the past year; a pneumococcal vaccination (PPV) ever; either a fecal occult blood test (FOBT or FIT) within the previous year, a FIT-DNA test within the previous 3 years, a sigmoidoscopy within the previous 5 years, a sigmoidoscopy within the previous 10 years with a FOBT in the previous year, a colonoscopy within the previous 10 years, or a CT colonography (virtual colonoscopy) within the previous 5 years; and a mammogram in the past 2 years. Men: Number of men aged ≥65 years reporting having received all of the following: an influenza vaccination in the past year; a pneumococcal vaccination (PPV) ever; and either a fecal occult blood test (FOBT or FIT) within the previous year, a FIT-DNA test within the previous 3 years, a sigmoidoscopy within the previous 5 years, a sigmoidoscopy within the previous 10 years with a FOBT in the previous year, a colonoscopy within the previous 10 years, or a CT colonography (virtual colonoscopy) within the previous 5 years. The probability was then applied to the detailed population estimates at the appropriate geographic level to generate the prevalence. The 95% confidence interval was derived using Monte Carlo simulation.",
+  "measure_type": "Prevalence (crude and age-adjusted)",
+  "time_period": "Calendar year",
+  "notes": "This measure is limited to a select set of clinical preventive services by age and sex for which data are available in the BRFSS. Data for all these services are not available every year because some questions are only asked in alternating years. This indicator should not be assumed to cover all recommended clinical preventive services for this age group. Some services are recommended for adults at different age groups or with certain age limits. Thus, this measure may underestimate the prevalence for some preventive services, such as colonoscopy and mammography use."
+ }
+]
