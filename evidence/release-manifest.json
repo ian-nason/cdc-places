@@ -1,0 +1,204 @@
+{
+  "attach_file": "cdc_places.duckdb",
+  "build": {
+    "built_at": "2026-12-21T03:31:09Z",
+    "command": "build_database.py --county-gz ../download/places-county-2025.csv.gz --tract-gz ../download/places-tract-2025.csv.gz --definitions evidence/measure-definitions.json --source-manifest evidence/source-manifest.json --out data/cdc_places.duckdb --validation-out evidence/validation.json",
+    "environment": "python 3.12.3, duckdb 1.5.5, Linux x86_64",
+    "git_commit": null
+  },
+  "coverage": {
+    "data_date_range": "BRFSS 2022-2023 (December 2025 release)",
+    "geographies": {
+      "county": 3144,
+      "tract": 83522,
+      "us": 1
+    },
+    "ky_pa_split": {
+      "2022": {
+        "measures": 5,
+        "with_ky_pa": 5
+      },
+      "2023": {
+        "measures": 35,
+        "with_ky_pa": 0
+      }
+    },
+    "release_label": "December 2025"
+  },
+  "dataset_id": "cdc-places",
+  "dictionary_file": "DICTIONARY.md",
+  "files": [
+    {
+      "bytes": 153890816,
+      "name": "cdc_places.duckdb",
+      "role": "database",
+      "sha256": "a717b32dd27e32041e05ae2c3a46b9c4dbb371abdb545d3d54403d28af3c0fd0"
+    },
+    {
+      "bytes": 5831,
+      "name": "DICTIONARY.md",
+      "role": "dictionary",
+      "sha256": "44dab9ace3b4dd8d21e3dd0704b262f22afd91af0e0f5a4af04344dc620344fc"
+    }
+  ],
+  "hf_repo": "Nason/cdc-places-database",
+  "manifest_version": 1,
+  "publication": {
+    "command": "publish_release.py",
+    "environment": "python 3.12.3, duckdb 1.5.5, Linux x86_64",
+    "git_commit": "fe9b6ab2e26db067dbeb8b7f9fa6cfa33167c044",
+    "published_at": "2026-12-21T03:35:26Z"
+  },
+  "rights": {
+    "license": "other",
+    "license_link": "https://www.usa.gov/government-works",
+    "license_name": "us-government-public-domain"
+  },
+  "schema": {
+    "table_rows": {
+      "estimate_types": 2,
+      "estimates": 3276582,
+      "geographies": 86667,
+      "measures": 40,
+      "release_coverage": 45,
+      "source_files": 10
+    },
+    "tables": 6,
+    "total_rows": 3363346
+  },
+  "sources": {
+    "attribution": "Centers for Disease Control and Prevention, National Center for Chronic Disease Prevention and Health Promotion, Division of Population Health",
+    "data_portal": "https://data.cdc.gov/",
+    "edition": "CDC PLACES December 2025 release (county dataset rows updated 2025-12-04, tract 2025-12-12)",
+    "extraction_note": "Bulk CSV export per geography via https://data.cdc.gov/api/v3/views/{id}/export.csv; the legacy /api/views/{id}/rows.csv?accessType=DOWNLOAD endpoint returned 410 Gone (Socrata feature_deprecated, sunset 2026-12-22). /api/views metadata (rowsUpdatedAt) and SODA row counts were verified immediately before and after each download and did not change. One compressed copy of each export is retained; sha256/bytes above are the decompressed CSV identity, gz_* the retained gzip copy.",
+    "files": [
+      {
+        "bytes": 63026528,
+        "gz_bytes": 10537678,
+        "gz_sha256": "94a5679d0dd8b625acb3fbf12873ad5e2a8f5803bcb5ca2a0f9958ed13f0e58e",
+        "metadata_stable_across_download": true,
+        "metadata_url": "https://data.cdc.gov/api/views/swc5-untb.json",
+        "name": "PLACES: Local Data for Better Health, County Data, 2025 release",
+        "retrieved_utc": "2026-12-21T03:11:47Z",
+        "role": "export",
+        "row_count": 229298,
+        "rows_updated_at_epoch": 1764844506,
+        "rows_updated_at_utc": "2025-12-04T10:35:06Z",
+        "sha256": "1fdb53e64ad99414977e5acfe828bdb7f4fbf7783dec87a9abb38b0a96efebbb",
+        "socrata_id": "swc5-untb",
+        "source_file_id": "county-csv",
+        "url": "https://data.cdc.gov/api/v3/views/swc5-untb/export.csv"
+      },
+      {
+        "bytes": 867875962,
+        "gz_bytes": 115807674,
+        "gz_sha256": "754723cdfcad8413b93a9ba3394b4b6edc5721cc60ead1570b1294f341aac593",
+        "metadata_stable_across_download": true,
+        "metadata_url": "https://data.cdc.gov/api/views/cwsq-ngmh.json",
+        "name": "PLACES: Local Data for Better Health, Census Tract Data, 2025 release",
+        "retrieved_utc": "2026-12-21T03:14:05Z",
+        "role": "export",
+        "row_count": 3047284,
+        "rows_updated_at_epoch": 1765560443,
+        "rows_updated_at_utc": "2025-12-12T17:27:23Z",
+        "sha256": "5d53fa3417c6b5c91318621cf60999f12c10ba13eb772e43af4fb24f032fb650",
+        "socrata_id": "cwsq-ngmh",
+        "source_file_id": "tract-csv",
+        "url": "https://data.cdc.gov/api/v3/views/cwsq-ngmh/export.csv"
+      },
+      {
+        "bytes": 50573,
+        "name": "release-notes.html",
+        "retrieved_utc": "2026-12-21T03:07:33Z",
+        "role": "control",
+        "sha256": "3137c133e632a43464c4479bfebbe76933cb2fefb0bbfb7b1bbc366d84f3e7fc",
+        "source_file_id": "release-notes",
+        "url": "https://www.cdc.gov/places/current-release-notes/index.html"
+      },
+      {
+        "bytes": 48283,
+        "name": "measure-definitions.html",
+        "retrieved_utc": "2026-12-21T03:07:34Z",
+        "role": "control",
+        "sha256": "1b7c32d9ec2b3cb043c3387a13531ca2838f4624065d8762d9822e87d2a1612f",
+        "source_file_id": "measure-definitions-index",
+        "url": "https://www.cdc.gov/places/measure-definitions/index.html"
+      },
+      {
+        "bytes": 69946,
+        "name": "md-disability.html",
+        "retrieved_utc": "2026-12-21T03:08:02Z",
+        "role": "control",
+        "sha256": "384520f13b646bf3babb50bd6326b750a9495c8777943633c375f7a68c5f32e8",
+        "source_file_id": "definitions-disability",
+        "url": "https://www.cdc.gov/places/measure-definitions/disability.html"
+      },
+      {
+        "bytes": 127763,
+        "name": "md-health-outcomes.html",
+        "retrieved_utc": "2026-12-21T03:08:03Z",
+        "role": "control",
+        "sha256": "843f7d4c104ef166a0f08970792da23c560c97306d8ab3ff51b677fc4d0a27ab",
+        "source_file_id": "definitions-health-outcomes",
+        "url": "https://www.cdc.gov/places/measure-definitions/health-outcomes.html"
+      },
+      {
+        "bytes": 99041,
+        "name": "md-health-related-social-needs.html",
+        "retrieved_utc": "2026-12-21T03:08:04Z",
+        "role": "control",
+        "sha256": "e84f1aca3c797642caf6a3e45513ec1567e85b63b05bfa86500cd030c635990f",
+        "source_file_id": "definitions-health-related-social-needs",
+        "url": "https://www.cdc.gov/places/measure-definitions/health-related-social-needs.html"
+      },
+      {
+        "bytes": 69661,
+        "name": "md-health-risk-behaviors.html",
+        "retrieved_utc": "2026-12-21T03:08:05Z",
+        "role": "control",
+        "sha256": "b039dbcae4efa98b4271ac71e0292bf2bf76eac26c003ca73c946802c4ac6f02",
+        "source_file_id": "definitions-health-risk-behaviors",
+        "url": "https://www.cdc.gov/places/measure-definitions/health-risk-behaviors.html"
+      },
+      {
+        "bytes": 61931,
+        "name": "md-health-status.html",
+        "retrieved_utc": "2026-12-21T03:08:06Z",
+        "role": "control",
+        "sha256": "30466bc650eea9937d71da0f17c42bc38dae42513a948c9a7f58a77dfac453d1",
+        "source_file_id": "definitions-health-status",
+        "url": "https://www.cdc.gov/places/measure-definitions/health-status.html"
+      },
+      {
+        "bytes": 110144,
+        "name": "md-prevention.html",
+        "retrieved_utc": "2026-12-21T03:08:07Z",
+        "role": "control",
+        "sha256": "501247de6e6710bf03405e7c9ad000bee6a5f1244fd56e0767b5fad3fbb64899",
+        "source_file_id": "definitions-prevention",
+        "url": "https://www.cdc.gov/places/measure-definitions/prevention.html"
+      }
+    ],
+    "license": "Public domain (recorded in the data.cdc.gov dataset metadata for both views)",
+    "release_label": "December 2025",
+    "retrieved": "2026-12-21",
+    "source_page": "https://www.cdc.gov/places/"
+  },
+  "verified": {
+    "data_revision": "d795753508ffe3013e80898b07c883c4d9370391",
+    "methods": {
+      "DICTIONARY.md": "git-blob-sha1",
+      "README.md": "git-blob-sha1",
+      "cdc_places.duckdb": "lfs-sha256",
+      "release-manifest.json": "git-blob-sha1"
+    },
+    "revision": "1623b66c316f9a87a4ee8c4515beb958ad31f705",
+    "urls": {
+      "DICTIONARY.md": "https://huggingface.co/datasets/Nason/cdc-places-database/resolve/1623b66c316f9a87a4ee8c4515beb958ad31f705/DICTIONARY.md",
+      "README.md": "https://huggingface.co/datasets/Nason/cdc-places-database/resolve/1623b66c316f9a87a4ee8c4515beb958ad31f705/README.md",
+      "cdc_places.duckdb": "https://huggingface.co/datasets/Nason/cdc-places-database/resolve/1623b66c316f9a87a4ee8c4515beb958ad31f705/cdc_places.duckdb",
+      "release-manifest.json": "https://huggingface.co/datasets/Nason/cdc-places-database/resolve/1623b66c316f9a87a4ee8c4515beb958ad31f705/release-manifest.json"
+    },
+    "verified_at": "2026-12-21T03:36:48Z"
+  }
+}

@@ -1,0 +1,11 @@
+verified_at_utc: 2026-12-21T03:37:11.504117+00:00
+attach_url: https://huggingface.co/datasets/Nason/cdc-places-database/resolve/1623b66c316f9a87a4ee8c4515beb958ad31f705/cdc_places.duckdb
+('estimate_types', 2)
+('estimates', 3276582)
+('geographies', 86667)
+('measures', 40)
+('release_coverage', 45)
+('source_files', 10)
+total estimates: 3276582
+ky_pa: [(2022, 5, 5), (2023, 35, 0)]
+sample: [('26163559800', Decimal('31.50'), Decimal('28.60'), Decimal('34.10')), ('26163522500', Decimal('30.50'), Decimal('27.30'), Decimal('33.50')), ('26163514300', Decimal('30.00'), Decimal('27.30'), Decimal('32.60'))]
